@@ -1,0 +1,22 @@
+body {
+    margin: 5vw;
+}
+
+h1 {
+    font-size: 4vw;
+    margin-top: 5vh;
+}
+
+label {
+    font-size: 2vw;
+    line-height: 1.5;
+}
+
+input {
+    display: block;
+    width: 80vw;
+    height: 5vh;
+    font-size: 2vw;
+    margin-top: 2vh;
+    box-sizing: border-box;
+}
